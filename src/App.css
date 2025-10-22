@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #fffaf8;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .logo {
+    font-weight: 700;
+    color: #C778DD;
+}
+
+.header ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.header a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.header a:hover {
+    color: #C778DD;
+}
+
+/* Profile */
+.profile-section {
+    display: flex;
+    justify-content: center;
+    padding: 4rem 2rem;
+}
+
+.profile-container {
+    display: flex;
+    flex-direction: row;
+    max-width: 1000px;
+    align-items: center;
+    gap: 2rem;
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.profile-text {
+    max-width: 600px;
+}
+
+/* About */
+.about-section {
+    padding: 3rem 2rem;
+    background: #fdf0ff;
+    text-align: center;
+}
+
+.about-section h2 {
+    color: #C778DD;
+    margin-bottom: 1rem;
+}
+
+/* Contact */
+.contact-section {
+    padding: 3rem 2rem;
+    background: #fff;
+    text-align: center;
+}
+
+.contact-section a {
+    color: #C778DD;
+}
+
+.contact-section a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .profile-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+}
